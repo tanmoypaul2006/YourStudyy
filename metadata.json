@@ -1,0 +1,6 @@
+{
+  "name": "Study Time Table Analyzer",
+  "description": "A premium, glassmorphic study schedule planner and productivity analyzer with smart suggestions, Pomodoro timer, countdowns, interactive charts, and goal tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
